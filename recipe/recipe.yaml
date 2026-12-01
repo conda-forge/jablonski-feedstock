@@ -1,5 +1,5 @@
 context:
-  version: "0.5.0"
+  version: "0.5.1"
   python_min: '3.12'
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jablonski/jablonski-${{ version }}.tar.gz
-  sha256: d1c936d2427df97d8c4d52c7b243c4a96bb710ff74f9b46de998dde2a1cbf792
+  sha256: 058f9bc037e2770f27ecdd75b20dbf7d4af37833a334dabad47d1d99effeb846
 
 build:
   noarch: python
